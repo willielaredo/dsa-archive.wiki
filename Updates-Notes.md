@@ -6,7 +6,7 @@ Formatting the articles in a way that they can easily integrated into another pu
 
 Static site using Jekyll framework. 
 
-Published by GitHub Pages on www.williethompson.org
+Published by GitHub Pages at [www.williethompson.org](https://www.williethompson.org/dsa-archive/)
 
 # Digitization Process
 
